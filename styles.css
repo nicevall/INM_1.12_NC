@@ -1,0 +1,407 @@
+/* ============================================
+   VARIABLES CSS - TEMA CLARO (Light Mode)
+   ============================================ */
+:root {
+    /* Colores primarios - Inspirados en la energía del rock */
+    --primary-color: #E63946;
+    /* Rojo vibrante - energía y pasión */
+    --primary-hover: #C62E38;
+    --primary-light: #FF4D5A;
+
+    /* Colores secundarios - Contraste y modernidad */
+    --secondary-color: #1D3557;
+    /* Azul marino oscuro - profundidad */
+    --secondary-hover: #162840;
+    --secondary-light: #2A4A6F;
+
+    /* Color de acento/advertencia */
+    --warning-color: #F4A261;
+    /* Naranja cálido - creatividad */
+    --warning-hover: #E89250;
+
+    /* Colores de fondo y superficie */
+    --background-primary: #F1FAEE;
+    /* Blanco verdoso suave */
+    --background-secondary: #FFFFFF;
+    --surface-color: #FFFFFF;
+
+    /* Colores de texto */
+    --text-primary: #1D3557;
+    --text-secondary: #457B9D;
+    --text-disabled: #A8DADC;
+
+    /* Bordes y sombras */
+    --border-color: #A8DADC;
+    --shadow-sm: 0 2px 4px rgba(29, 53, 87, 0.1);
+    --shadow-md: 0 4px 8px rgba(29, 53, 87, 0.15);
+    --shadow-lg: 0 8px 16px rgba(29, 53, 87, 0.2);
+
+    /* Transiciones */
+    --transition-speed: 0.3s;
+}
+
+/* ============================================
+   VARIABLES CSS - TEMA OSCURO (Dark Mode)
+   ============================================ */
+[data-theme="dark"] {
+    /* Colores primarios ajustados para modo oscuro */
+    --primary-color: #FF5A67;
+    --primary-hover: #FF404F;
+    --primary-light: #FF7080;
+
+    /* Colores secundarios */
+    --secondary-color: #4A90A4;
+    --secondary-hover: #5FA3B7;
+    --secondary-light: #6BB5CA;
+
+    /* Color de advertencia */
+    --warning-color: #FFB577;
+    --warning-hover: #FFA05C;
+
+    /* Colores de fondo oscuros */
+    --background-primary: #0F1419;
+    /* Negro azulado profundo */
+    --background-secondary: #1A1F29;
+    --surface-color: #242B38;
+
+    /* Colores de texto invertidos */
+    --text-primary: #E8F1F5;
+    --text-secondary: #A8DADC;
+    --text-disabled: #457B9D;
+
+    /* Bordes y sombras para modo oscuro */
+    --border-color: #2A3441;
+    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 4px 8px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.5);
+}
+
+/* ============================================
+   ESTILOS GLOBALES
+   ============================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--background-primary);
+    color: var(--text-primary);
+    line-height: 1.6;
+    transition: background-color var(--transition-speed) ease,
+        color var(--transition-speed) ease;
+}
+
+/* ============================================
+   BARRA DE NAVEGACIÓN
+   ============================================ */
+.navbar {
+    background-color: var(--surface-color);
+    border-bottom: 2px solid var(--border-color);
+    box-shadow: var(--shadow-md);
+    padding: 1rem 0;
+    transition: all var(--transition-speed) ease;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: var(--primary-color);
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-link {
+    color: var(--text-primary);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color var(--transition-speed) ease;
+}
+
+.nav-link:hover {
+    color: var(--primary-color);
+}
+
+/* Theme Toggle Button */
+.theme-toggle {
+    background-color: var(--secondary-color);
+    color: white;
+    border: 2px solid var(--border-color);
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all var(--transition-speed) ease;
+}
+
+.theme-toggle:hover {
+    background-color: var(--secondary-hover);
+    transform: rotate(20deg);
+}
+
+/* ============================================
+   CONTENIDO PRINCIPAL
+   ============================================ */
+.main-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.hero {
+    text-align: center;
+    padding: 3rem 0;
+    background-color: var(--surface-color);
+    border-radius: 12px;
+    margin-bottom: 2rem;
+    box-shadow: var(--shadow-md);
+    transition: all var(--transition-speed) ease;
+}
+
+.hero h2 {
+    color: var(--primary-color);
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    color: var(--text-secondary);
+    font-size: 1.2rem;
+}
+
+/* ============================================
+   SECCIÓN DE DEMOSTRACIÓN
+   ============================================ */
+.demo-section {
+    background-color: var(--surface-color);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: var(--shadow-md);
+    transition: all var(--transition-speed) ease;
+}
+
+.demo-section h3 {
+    color: var(--text-primary);
+    margin-bottom: 2rem;
+    border-bottom: 3px solid var(--primary-color);
+    padding-bottom: 0.5rem;
+}
+
+.demo-section h4 {
+    color: var(--text-primary);
+    margin: 1.5rem 0 1rem 0;
+}
+
+/* ============================================
+   BOTONES
+   ============================================ */
+.buttons-demo {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+}
+
+.btn {
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all var(--transition-speed) ease;
+    box-shadow: var(--shadow-sm);
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.btn-primary:hover:not(:disabled) {
+    background-color: var(--primary-hover);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background-color: var(--secondary-color);
+    color: white;
+}
+
+.btn-secondary:hover {
+    background-color: var(--secondary-hover);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-2px);
+}
+
+.btn-warning {
+    background-color: var(--warning-color);
+    color: var(--text-primary);
+}
+
+.btn-warning:hover {
+    background-color: var(--warning-hover);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-2px);
+}
+
+.btn:disabled {
+    background-color: var(--text-disabled);
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.btn-sm {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+}
+
+/* ============================================
+   TARJETAS (CARDS)
+   ============================================ */
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+.card {
+    background-color: var(--background-secondary);
+    border: 2px solid var(--border-color);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    transition: all var(--transition-speed) ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--primary-color);
+}
+
+.card-header {
+    background-color: var(--secondary-color);
+    color: white;
+    padding: 1rem;
+}
+
+.card-header h4 {
+    margin: 0;
+    color: white;
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+.card-body p {
+    color: var(--text-secondary);
+    margin-bottom: 1rem;
+}
+
+.badge {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+}
+
+.card-footer {
+    padding: 1rem;
+    border-top: 1px solid var(--border-color);
+    background-color: var(--background-primary);
+    transition: all var(--transition-speed) ease;
+}
+
+/* ============================================
+   FORMULARIOS
+   ============================================ */
+.form-demo {
+    margin-top: 2rem;
+    padding: 2rem;
+    background-color: var(--background-primary);
+    border-radius: 8px;
+    border: 2px solid var(--border-color);
+}
+
+.search-form {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.form-group label {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.form-input {
+    padding: 0.75rem;
+    border: 2px solid var(--border-color);
+    border-radius: 8px;
+    background-color: var(--surface-color);
+    color: var(--text-primary);
+    font-size: 1rem;
+    transition: all var(--transition-speed) ease;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(230, 57, 70, 0.1);
+}
+
+.form-input::placeholder {
+    color: var(--text-disabled);
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+@media (max-width: 768px) {
+    .nav-menu {
+        gap: 1rem;
+        font-size: 0.9rem;
+    }
+
+    .hero h2 {
+        font-size: 1.8rem;
+    }
+
+    .cards-container {
+        grid-template-columns: 1fr;
+    }
+
+    .buttons-demo {
+        flex-direction: column;
+    }
+}

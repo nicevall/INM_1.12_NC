@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VinylVibe - Plataforma de Música Rock</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Barra de navegación -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">🎸 VinylVibe</h1>
+            <ul class="nav-menu">
+                <li><a href="#" class="nav-link">Inicio</a></li>
+                <li><a href="#" class="nav-link">Biblioteca</a></li>
+                <li><a href="#" class="nav-link">Radio</a></li>
+                <li><a href="#" class="nav-link">Perfil</a></li>
+            </ul>
+            <!-- Theme Switcher -->
+            <button id="theme-toggle" class="theme-toggle" aria-label="Cambiar tema">
+                <span class="theme-icon">🌙</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Contenido principal -->
+    <main class="main-content">
+        <section class="hero">
+            <h2>Descubre el poder del rock clásico</h2>
+            <p>Explora miles de álbumes legendarios y artistas icónicos</p>
+        </section>
+
+        <!-- Sección de botones de demostración -->
+        <section class="demo-section">
+            <h3>Componentes de Interfaz</h3>
+
+            <div class="buttons-demo">
+                <h4>Botones</h4>
+                <button class="btn btn-primary">Reproducir ahora</button>
+                <button class="btn btn-secondary">Agregar a favoritos</button>
+                <button class="btn btn-warning">Compartir</button>
+                <button class="btn btn-primary" disabled>Botón deshabilitado</button>
+            </div>
+
+            <!-- Tarjetas de demostración -->
+            <div class="cards-container">
+                <div class="card">
+                    <div class="card-header">
+                        <h4>Led Zeppelin</h4>
+                    </div>
+                    <div class="card-body">
+                        <p>Rock clásico británico que definió una era musical completa.</p>
+                        <span class="badge">Classic Rock</span>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-sm btn-primary">Escuchar</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h4>Pink Floyd</h4>
+                    </div>
+                    <div class="card-body">
+                        <p>Pioneros del rock progresivo con álbumes conceptuales épicos.</p>
+                        <span class="badge">Progressive</span>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-sm btn-primary">Escuchar</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h4>The Rolling Stones</h4>
+                    </div>
+                    <div class="card-body">
+                        <p>La banda más grande de rock and roll de todos los tiempos.</p>
+                        <span class="badge">Rock & Roll</span>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-sm btn-primary">Escuchar</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Formulario de demostración -->
+            <div class="form-demo">
+                <h4>Formulario de búsqueda</h4>
+                <form class="search-form">
+                    <div class="form-group">
+                        <label for="artist">Artista</label>
+                        <input type="text" id="artist" placeholder="Nombre del artista" class="form-input">
+                    </div>
+                    <div class="form-group">
+                        <label for="album">Álbum</label>
+                        <input type="text" id="album" placeholder="Nombre del álbum" class="form-input">
+                    </div>
+                    <div class="form-group">
+                        <label for="genre">Género</label>
+                        <select id="genre" class="form-input">
+                            <option value="">Selecciona un género</option>
+                            <option value="classic">Classic Rock</option>
+                            <option value="progressive">Progressive Rock</option>
+                            <option value="metal">Heavy Metal</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Buscar</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
